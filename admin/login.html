@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLOW & GLAM | Admin Login</title>
+    <!-- <link rel="stylesheet" href="css/admin.css"> -->
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <div class="login-logo">GLOW <span>&</span> GLAM</div>
+        <p class="login-subtitle">ADMIN PANEL</p>
+
+        <h2>Welcome Back!</h2>
+        <p class="login-description">Login to manage your beauty store.</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="username"
+                    placeholder="Enter username" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password"
+                    placeholder="Enter password" required>
+            </div>
+
+            <button type="submit" class="login-btn">
+                Login to Dashboard
+            </button>
+
+            <p id="loginMessage"></p>
+        </form>
+
+        <a href="../index.html" class="back-link">
+            ← Back to Website
+        </a>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

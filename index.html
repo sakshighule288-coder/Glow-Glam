@@ -1,0 +1,489 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Glam | Beauty Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+    <a href="#home" class="logo">GLOW<span>&</span>GLAM</a>
+
+    <button class="menu-btn" id="menuBtn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#shop">Shop</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-icons">
+        <button id="searchToggle" aria-label="Search">
+            <i class="fas fa-search"></i>
+        </button>
+
+        <a href="#wishlist" aria-label="Wishlist">
+            <i class="far fa-heart"></i>
+            <span id="wishCount">0</span>
+        </a>
+
+        <button id="cartToggle" aria-label="Shopping cart">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<!-- SEARCH BAR -->
+
+<div class="search-box" id="searchBox">
+    <input type="text" id="searchInput"
+    placeholder="Search beauty products...">
+</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span class="tag">WELCOME TO GLOW & GLAM</span>
+
+        <h1>Beauty Begins<br>With <span>You.</span></h1>
+
+        <p>
+            Discover your beauty with our premium
+            cosmetics, skincare and salon services.
+            Feel beautiful, feel confident!
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#shop" class="btn">SHOP NOW <i class="fas fa-arrow-right"></i></a>
+            <a href="#services" class="btn btn-outline">OUR SERVICES</a>
+        </div>
+
+        <div class="hero-rating">
+            <span>★★★★★</span>
+            <p>Beauty made with love</p>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="./Makeup_Brand.webp" alt="Beauty makeup collection">
+        <div class="floating-card">
+            <span></span>
+            <div>
+                <strong>Natural Beauty</strong>
+                <small>Everyday Glow</small>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+    <div class="feature">
+        <i class="fas fa-truck-fast"></i>
+        <div><h4>Free Delivery</h4><p>On orders above ₹999</p></div>
+    </div>
+
+    <div class="feature">
+        <i class="fas fa-leaf"></i>
+        <div><h4>Quality Products</h4><p>Carefully selected essentials</p></div>
+    </div>
+
+    <div class="feature">
+        <i class="fas fa-heart"></i>
+        <div><h4>Beauty Care</h4><p>Made for your confidence</p></div>
+    </div>
+
+    <div class="feature">
+        <i class="fas fa-headset"></i>
+        <div><h4>Customer Support</h4><p>We're here to help</p></div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+
+    <div class="about-image">
+        <img src="./Eyebrushes.webp" alt="Beauty products">
+    </div>
+
+    <div class="about-content">
+        <span class="subtitle">ABOUT OUR BRAND</span>
+        <h2>Enhance Your Beauty,<br><em>Celebrate Yourself.</em></h2>
+
+        <p>
+            Welcome to Glow & Glam, your destination for
+            beauty, skincare, makeup and self-care.
+            We believe every woman deserves to feel
+            confident and beautiful.
+        </p>
+
+        <p>
+            Explore our cosmetics collection and enjoy
+            professional beauty parlour services.
+        </p>
+
+        <a href="#shop" class="btn">DISCOVER MORE</a>
+    </div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories section">
+
+    <div class="section-title">
+        <span class="subtitle">EXPLORE COLLECTIONS</span>
+        <h2>Shop By Category</h2>
+        <p>Find your favourite beauty essentials.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <button class="category-card" data-category="Makeup">
+            <img src="./colorful-makeup-palette-stockcake.jpg" alt="Makeup">
+            <span>Makeup</span>
+        </button>
+
+        <button class="category-card" data-category="Skincare">
+            <img src="./skin care.webp" alt="Skincare">
+            <span>Skincare</span>
+        </button>
+
+        <button class="category-card" data-category="Haircare">
+            <img src="./haircare.jpg" alt="Haircare">
+            <span>Haircare</span>
+        </button>
+
+        <button class="category-card" data-category="Fragrance">
+            <img src="./perfume_body_spray.webp" alt="Fragrance">
+            <span>Fragrance</span>
+        </button>
+
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="shop section" id="shop">
+
+    <div class="section-title">
+        <span class="subtitle">OUR BEAUTY STORE</span>
+        <h2>Discover Our Products</h2>
+        <p>Beauty essentials for your everyday glow.</p>
+    </div>
+
+    <div class="shop-toolbar">
+        <div class="filters" id="filters">
+            <button class="filter-btn active" data-filter="All">All</button>
+            <button class="filter-btn" data-filter="Makeup">Makeup</button>
+            <button class="filter-btn" data-filter="Skincare">Skincare</button>
+            <button class="filter-btn" data-filter="Haircare">Haircare</button>
+            <button class="filter-btn" data-filter="Fragrance">Fragrance</button>
+        </div>
+
+        <select id="sortProducts">
+            <option value="default">Sort Products</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+        <!-- Products added using JavaScript -->
+    </div>
+
+    <div class="center">
+        <button class="btn" id="showAllBtn">EXPLORE PRODUCTS</button>
+    </div>
+
+</section>
+
+<!-- PROMO BANNER -->
+
+<section class="promo">
+    <div>
+        <span>YOUR BEAUTY, YOUR RULES</span>
+        <h2>Glow Like Never Before!</h2>
+        <p>Discover beauty essentials that make you feel special.</p>
+        <a href="#shop" class="btn">SHOP COLLECTION</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services section" id="services">
+
+    <div class="section-title">
+        <span class="subtitle">PROFESSIONAL BEAUTY CARE</span>
+        <h2>Our Parlour Services</h2>
+        <p>Relax, refresh and rediscover yourself.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <img src="./facial skin care.png" alt="Facial">
+            <div>
+                <h3>Facial & Skin Care</h3>
+                <p>Refreshing facial and skincare treatments.</p>
+                <strong>Starting ₹799</strong>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="./hair styling.webp" alt="Hair styling">
+            <div>
+                <h3>Hair Styling</h3>
+                <p>Professional haircuts and styling.</p>
+                <strong>Starting ₹499</strong>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="./bridal mekup.1603" alt="Makeup">
+            <div>
+                <h3>Bridal Makeup</h3>
+                <p>Beautiful looks for your special day.</p>
+                <strong>Starting ₹4,999</strong>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="./Nailart_1.webp" alt="Nail care">
+            <div>
+                <h3>Nail Art & Care</h3>
+                <p>Beautiful nails with elegant designs.</p>
+                <strong>Starting ₹599</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WISHLIST -->
+
+<section class="section wishlist" id="wishlist">
+    <div class="section-title">
+        <span class="subtitle">YOUR FAVOURITES</span>
+        <h2>My Wishlist <i class="far fa-heart"></i></h2>
+    </div>
+    <div class="product-grid" id="wishlistGrid"></div>
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking section" id="booking">
+
+    <div class="booking-info">
+        <span class="subtitle">BOOK YOUR VISIT</span>
+        <h2>Time To Pamper<br><em>Yourself!</em></h2>
+        <p>Book your favourite beauty service.
+        Our team will contact you to confirm your appointment.</p>
+        <img src="./Attracting-new-salon-customers.jpg" alt="Beauty salon interior">
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+        <h3>Book An Appointment</h3>
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Enter phone number" required>
+
+        <label>Select Service</label>
+        <select name="service" required>
+            <option value="">Choose Service</option>
+            <option>Facial & Skin Care</option>
+            <option>Hair Styling</option>
+            <option>Bridal Makeup</option>
+            <option>Nail Art & Care</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" name="date" id="bookingDate" required>
+
+        <label>Additional Message</label>
+        <textarea name="message" placeholder="Any special request?"></textarea>
+
+        <button class="btn" type="submit">BOOK APPOINTMENT</button>
+
+        <p id="bookingMessage" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+    <span>STAY BEAUTIFUL</span>
+    <h2>Join Our Beauty Community</h2>
+    <p>Subscribe for beauty updates, new arrivals and offers.</p>
+
+    <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">SUBSCRIBE</button>
+    </form>
+    <p id="newsletterMessage" aria-live="polite"></p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+
+    <div class="section-title">
+        <span class="subtitle">GET IN TOUCH</span>
+        <h2>We'd Love To Hear From You</h2>
+    </div>
+
+    <div class="contact-grid">
+        <div><i class="fas fa-location-dot"></i><h3>Our Address</h3><p>Your City, Maharashtra, India</p></div>
+        <div><i class="fas fa-phone"></i><h3>Call Us</h3><p>+91 98765 43210</p></div>
+        <div><i class="fas fa-envelope"></i><h3>Email Us</h3><p>glow&glam@gmail.com</p></div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        <a href="#home" class="logo">GLOW<span>&</span>GLAM</a>
+        <p>Your beauty destination for cosmetics,
+        skincare and professional salon services.</p>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#shop">Shop</a>
+        <a href="#services">Services</a>
+    </div>
+
+    <div>
+        <h3>Customer Care</h3>
+        <a href="#contact">Contact Us</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#wishlist">Wishlist</a>
+    </div>
+
+    <div>
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        </div>
+    </div>
+
+</footer>
+
+<div class="copyright">
+    © 2026 Glow & Glam. All Rights Reserved.
+</div>
+
+<!-- CART SIDEBAR -->
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h2>My Shopping Bag</h2>
+        <button id="closeCart" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+
+<div class="cart-footer">
+
+    <div id="cartSummary">
+        <h3>Total: <span id="cartTotal">₹0</span></h3>
+
+        <button class="btn" id="checkoutBtn">
+            PROCEED TO CHECKOUT
+        </button>
+    </div>
+
+    <div id="checkoutForm" style="display: none;">
+
+        <h2>Delivery Details</h2>
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter Your Full Name"
+            required
+        >
+
+        <input
+            type="tel"
+            id="customerMobile"
+            placeholder="Enter Mobile Number"
+            maxlength="10"
+            required
+        >
+
+        <textarea
+            id="customerAddress"
+            placeholder="Enter Complete Delivery Address"
+            required
+        ></textarea>
+
+        <h3>Payment Method</h3>
+
+        <label>
+            <input type="radio" checked disabled>
+            Cash on Delivery (COD)
+        </label>
+
+        <button class="btn" id="placeOrderBtn">
+            PLACE ORDER
+        </button>
+
+        <button class="btn" id="backToCartBtn" type="button">
+            BACK TO CART
+        </button>
+
+    </div>
+
+</div>
+    
+</aside>
+
+<script src="script.js"></script>
+
+</body>
+</html>

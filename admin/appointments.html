@@ -1,0 +1,82 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | GLOW & GLAM</title>
+    <!-- <link rel="stylesheet" href="css/admin.css"> -->
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h2>GLOW & GLAM</h2>
+        <p>Admin Panel</p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="appointments.html" class="active">Appointments</a>
+            <a href="customers.html">Customers</a>
+        </nav>
+
+        <button id="logoutBtn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="admin-header">
+            <h1>Manage Appointments</h1>
+            <p>View and manage salon bookings</p>
+        </header>
+
+        <section class="product-section">
+
+            <div class="section-heading">
+                <h2>All Appointments</h2>
+
+                <input
+                    type="text"
+                    id="searchAppointment"
+                    placeholder="Search customer..."
+                >
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Mobile</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentsTableBody"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyAppointmentsMessage" style="display:none;">
+                No appointments found.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="appointments.js"></script>
+
+</body>
+</html>

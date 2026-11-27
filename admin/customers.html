@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers | GLOW & GLAM</title>
+    <!-- <link rel="stylesheet" href="css/admin.css"> -->
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h2>GLOW & GLAM</h2>
+        <p>Admin Panel</p>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="customers.html" class="active">Customers</a>
+        </nav>
+
+        <button id="logoutBtn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="admin-header">
+            <h1>Manage Customers</h1>
+            <p>View and manage your customers</p>
+        </header>
+
+        <section class="product-section">
+
+            <div class="section-heading">
+                <h2>All Customers</h2>
+
+                <input
+                    type="text"
+                    id="searchCustomer"
+                    placeholder="Search customer..."
+                >
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Customer ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Mobile</th>
+                            <th>City</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="customersTableBody"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyCustomersMessage" style="display:none;">
+                No customers found.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="customers.js"></script>
+
+</body>
+</html>
